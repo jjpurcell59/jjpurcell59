@@ -1,16 +1,83 @@
-## Hi there 👋
+# Hi, I'm Jamison 👋
 
-<!--
-**jjpurcell59/jjpurcell59** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Cybersecurity Student at Brigham Young University–Idaho  
+💻 Interested in network security, ethical hacking, and secure software development
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+I’m currently studying Cybersecurity at BYU-Idaho, where I’m developing skills in:
+
+- Network security
+- Vulnerability assessment
+- Secure coding
+- System administration
+- Ethical hacking tools
+
+I enjoy building projects that combine software development and cybersecurity, and I'm always working to improve my technical skills.
+
+---
+
+## 🛠 Technical Skills
+
+Programming
+
+- Python
+- JavaScript
+- HTML / CSS
+
+Cybersecurity Tools
+
+- Linux CLI
+- Nikto
+- John the Ripper
+- VirtualBox
+
+Technologies
+
+- Git & GitHub
+- Firebase / Firestore
+- Streamlit
+
+---
+
+## 📚 Current Focus
+
+- Cybersecurity fundamentals
+- Network security and vulnerability scanning
+- Secure software development
+- Building hands-on security labs
+
+---
+
+## 📦 Projects
+
+### Firebase Inventory System
+A web-based inventory tracking system built using HTML, JavaScript, and Firebase.
+
+Features:
+- Cloud database integration with Firestore
+- Real-time inventory tracking
+- Min / max inventory alerts
+
+---
+
+### Security Lab Projects
+Hands-on cybersecurity exercises including:
+
+- Web vulnerability scanning with Nikto
+- Password cracking with John the Ripper
+- Network configuration and virtualization labs
+
+---
+
+## 📈 GitHub Stats
+
+GitHub Stats
+
+---
+
+## 📫 Connect
+
+- GitHub: https://github.com/jjpurcell59
